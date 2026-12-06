@@ -101,7 +101,7 @@ images/     Build photos
 
 ## Team
 
-Team Visioneers, SFIT Mumbai: **[Name 1, Name 2, Name 3, ...]**
+Team Visioneers, SFIT Mumbai: Ved Patil, Harsh Sutar, Soham Salekar
 
 ## Acknowledgements
 
